@@ -20,15 +20,15 @@ El centro no necesitaba más pacientes. Necesitaba dejar de administrar a mano l
 
 ```mermaid
 flowchart TB
-    subgraph Hoy
-        A1[El paciente escribe al WhatsApp del médico] --> A2[Ida y vuelta de 3 a 6 mensajes]
-        A2 --> A3[El médico carga el turno a mano]
-        A3 --> A4[Sin recordatorio: el lugar del que falta queda vacío]
-    end
     subgraph Propuesto
         B1[El paciente entra a un enlace o QR] --> B2[Elige entre los horarios libres]
         B2 --> B3[El turno aparece solo en el calendario]
         B3 --> B4[Recordatorio: si cancela, el lugar se ofrece a la lista de espera]
+    end
+    subgraph Hoy
+        A1[El paciente escribe al WhatsApp del médico] --> A2[Ida y vuelta de 3 a 6 mensajes]
+        A2 --> A3[El médico carga el turno a mano]
+        A3 --> A4[Sin recordatorio: el lugar del que falta queda vacío]
     end
 ```
 
